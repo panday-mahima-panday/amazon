@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazone Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo">
+
+                </div>
+            </div>
+            <div class="nav-address border">
+                <p class="deliver">Delivering Greater Noida 201310 </p>
+                <div class="add-icons">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="update">Update location</p>
+                </div>
+            </div>
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                    <option value="1">Alexa Skills</option>
+                    <option value="2">Amazon Devices</option>
+                    <option value="3">Amazon Fashion</option>
+                    <option value="4">Appliances</option>
+                    <option value="5">Apps & Games</option>
+                    <option value="6">Baby</option>
+                    <option value="7">Beauty & Personal Care</option>
+                    <option value="8">Books</option>
+                    <option value="9">Car & Motorbike</option>
+                    <option value="10">Clothing & Accessories</option>
+                    <option value="11">Collectibles & Fine Art</option>
+                    <option value="12">Computers & Accessories</option>
+                    <option value="13">Deals</option>
+                    <option value="14">Digital Music</option>
+                    <option value="15">Electronics</option>
+                    <option value="16">Garden & Outdoors</option>
+                    <option value="17">Gift Cards</option>
+                    <option value="18">Grocery & Gourmet Foods</option>
+                    <option value="19">Handmade</option>
+                    <option value="20">Health & Household</option>
+                    <option value="21">Home & Kitchen</option>
+                    <option value="22">Industrial & Scientific</option>
+                    <option value="23">Jewelry</option>
+                </select>
+                <input placeholder="Search Amazon.in " class="search-input" />
+
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="language border">
+                <img
+                    src="https://upload.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png">
+                <div class="show-text">EN
+
+                    <i class="fa-solid fa-caret-down down"></i>
+                    <!-- pop up while hovering the mouse -->
+                    <div class="language-select-box ">
+
+                        <div class="top-lang">
+                            <div class="tringl"><i class="fa-duotone fa-thin fa-triangle"></i></div>
+                            <div class="circle">
+                                <div class="cir"></div>
+                            </div>
+                            <h4 class="language-sel">English-EN</h4>
+                        </div>
+                        <div class="middle-lang">
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Hindi</h4>
+
+                            </div>
+
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Tamil</h4>
+
+                            </div>
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Telugu</h4>
+
+                            </div>
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Marathi</h4>
+
+                            </div>
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Panjabi</h4>
+
+                            </div>
+
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Urdu</h4>
+
+                            </div>
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Haryanbi</h4>
+
+                            </div>
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Kannada</h4>
+
+                            </div>
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Bangali</h4>
+
+                            </div>
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Malayalam</h4>
+
+                            </div>
+                            <div class="m-l-b">
+                                <div class="circle"></div>
+                                <h4 class="language-sel">Gujarati</h4>
+
+                            </div>
+
+                            <div class="m-l-b">
+                                <a href="#">Learn More</a>
+
+                            </div>
+                        </div>
+                        <div class="bottom-lang">
+                            <div class="b-text">You are shopping On Amazon.in</div>
+                            <a href="#">change country/region </a>
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="nav-signin border">
+                <div class="sign-text">
+                    <p class="signin"><span>Hello, Sign in</span></p>
+                    <p class="account">Account & Lists <i class="fa-solid fa-caret-down"></i></p>
+                </div>
+                <!-- pop up box on hovering on sign in -->
+                <div class="sign-select-box active ">
+
+                    <div class="top-part-sel">
+                        <div class="tringl2"></div>
+                        <div class="t-p-s-part">
+                            <button>Sign in</button>
+                            <p>new costomer ? <a href="#">Start here </a></p>
+                        </div>
+                    </div>
+                    <div class="left-right-wrap">
+                        <div class="left-part-sel">
+                            <div class="l-p-s-box">
+
+                                <ul>
+                                    <h3> Your Lists</h3>
+                                    <li>creat with list</li>
+                                    <li>wish from any website</li>
+                                    <li>baby wishlist</li>
+                                    <li>discover your style</li>
+                                    <li>explore showroom</li>
+                                </ul>
+
+                            </div>
+                        </div>
+                        <div class="right-part-sel">
+                            <div class="r-p-s-box">
+
+                                <ul>
+                                    <h3> Your Account </h3>
+                                    <li>Your Account </li>
+                                    <li>Your Orders</li>
+                                    <li>Your wish </li>
+                                    <li>Your recommendation</li>
+                                    <li>Your prime membership</li>
+                                    <li>Your prime vedio </li>
+                                    <li>Your subcriptions </li>
+                                    <li>Your memberships & subcriptions </li>
+                                    <li>Your free amazon business account</li>
+                                    <li>Your seller account </li>
+                                    <li>Your manage your content & device </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+
+            <div class="nav-return border">
+                <p class="return"><span>Returns</span></p>
+                <p class="order">& Orders</p>
+            </div>
+            <div class="nav-cart border">
+                <i class="fa-solid fa-cart-shopping cart-icon"></i>
+                Cart
+            </div>
+        </div>
+
+        </div>
+        <div class="panel">
+            <div class="panel-all">
+                <i class="fa-solid fa-bars"></i>
+                All
+            </div>
+            <div class="panel-ops">
+                <p>Fresh</p>
+                <p>MX Player</p>
+                <p>Sell</p>
+                <p>Bestsellers</p>
+                <p>Mobiles</p>
+                <p>Today's Deal</p>
+                <p>prime</p>
+                <p>Customer Service</p>
+                <p>New Releases</p>
+                <p>Electronics</p>
+                <p>Fashion</p>
+                <p>Amazone Pay</p>
+                <p>Computers</p>
+                <p>Books</p>
+                <p>Home improvement</p>
+
+            </div>
+            <div class="panel-deals">Shop deals in Electronics
+            </div>
+
+        </div>
+    </header>
+    <main>
+        <div class="hero-section">
+            <div class="hero-msg">
+                <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local
+                    delivery. <a> Click here to go to amazon.in</a></p>
+            </div>
+        </div>
+        <div class="shop-section">
+            <div class="box">
+                <div class="home-essentials">
+                    <h2>Revamp your home in style</h2>
+                    <p><a> See more</a></p>
+                    <div class="grid-container">
+                        <div class="item">
+                            <img src="r1.jpg" alt=" your home in style" />
+                            <p> your home in style</p>
+                        </div>
+                        <div class="item">
+                            <img src="r2.jpg" alt="Home Storage" />
+                            <p>Home Storage</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="r3.jpg" alt="Bedding" />
+                            <p>Bedding</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="r4.jpg" alt=" Home Decor" />
+                            <p>Home Decor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="box">
+                <div class="home-essentials">
+                    <h2>Shop for your home essentials</h2>
+                    <p><a> See more</a></p>
+                    <div class="grid-container">
+                        <div class="item">
+                            <img src="clean.jpg" alt="cleanings tools" />
+                            <p>Cleaning Tools</p>
+                        </div>
+                        <div class="item">
+                            <img src="storag.jpg" alt="Home Storage" />
+                            <p>Home Storage</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="bedd.jpg" alt="Bedding" />
+                            <p>Bedding</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="docor.jpg" alt="Home Decor" />
+                            <p>Home Decor</p>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="box">
+                <div class="home-essentials">
+                    <h2>Continue shopping for</h2>
+                    <p><a> See more</a></p>
+                    <div class="grid-container">
+                        <div class="item">
+                            <img src="r5.jpg" alt="light" />
+                            <p>Light</p>
+                        </div>
+                        <div class="item">
+                            <img src="r6.jpg" alt="Sefty" />
+                            <p>Sefty</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="r7.jpg" alt="spices" />
+                            <p>Spices</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="r8.jpg" alt="Home Decor" />
+                            <p>Vegetables</p>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <div class="general">
+                    <h2>New home arrivals under $50</h2>
+                  
+                    <div class="grid-container">
+                        <div class="item">
+                            <img src="kitchen.jpg" alt="Kitchen & Dining" />
+                            <p>Kitchen & Dining</p>
+                        </div>
+                        <div class="item">
+                            <img src="home.jpg" alt="Home improvement" />
+                            <p>Home improvement</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="decora.jpg" alt="decoration" />
+                            <p>Decoration</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="bath.jpg" alt="Bedding & Bathing" />
+                            <p>Bedding & Bathing</p>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="box">
+                <div class="home-essentials">
+                    <h2>Continue shopping for</h2>
+                    <p><a> See more</a></p>
+                    <div class="grid-container">
+                        <div class="item">
+                            <img src="r5.jpg" alt="light" />
+                            <p>Light</p>
+                        </div>
+                        <div class="item">
+                            <img src="r6.jpg" alt="Sefty" />
+                            <p>Sefty</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="r7.jpg" alt="spices" />
+                            <p>Spices</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="r8.jpg" alt="Home Decor" />
+                            <p>Vegetables</p>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="box">
+                <div class="home-essentials">
+                    <h2>Continue shopping for</h2>
+                    <p><a> See more</a></p>
+                    <div class="grid-container">
+                        <div class="item">
+                            <img src="r5.jpg" alt="light" />
+                            <p>Light</p>
+                        </div>
+                        <div class="item">
+                            <img src="r6.jpg" alt="Sefty" />
+                            <p>Sefty</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="r7.jpg" alt="spices" />
+                            <p>Spices</p>
+                        </div>
+
+                        <div class="item">
+                            <img src="r8.jpg" alt="Home Decor" />
+                            <p>Vegetables</p>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+           
+
+          
+        </div>
+
+
+    </main>
+    <footer>
+        <div class="foot-panel1">Back to Top</div>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to know</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Amazon</a>
+                <a>Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a>Aazon Science</a>
+                <a>Careers</a>
+            </ul>
+
+            <ul>
+                <p>Make Money with Us</p>
+                <a>sell product on Amazon</a>
+                <a>Sell on Amazon Bussines</a>
+                <a>Sell apps on Amazon</a>
+                <a>Become a affiliate</a>
+                <a>Advertise your products</a>
+                <a>sSlf publish with Us</a>
+                <a>Host in Amazon</a>
+                <a>See more Make Money with Us</a>
+            </ul>
+            <ul>
+                <p>Amazon Payments Products</p>
+                <a>Amazon Business Card</a>
+                <a>Shop with Points </a>
+                <a>Releted Your Balance</a>
+                <a>Amazon currency converter</a>
+
+            </ul>
+            <ul>
+                <p>Let Us Help You</p>
+                <a>Amazon and COVID-19</a>
+                <a>Your Account</a>
+                <a>Your Orders</a>
+                <a>Shopping rates and Policies</a>
+                <a>Returns & Replacement</a>
+                <a>Manage Your Content and Devices</a>
+                <a>Amazon Assistant Help</a>
+            </ul>
+        </div>
+        <div class="foot-panel3"></div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Conditions of Use</a>
+                <a>Privacy Notice</a>
+                <a>Your Ad Privacy Choices</a>
+            </div>
+            <div class="copy">
+                1996-2025 ,Amazon.com ,Inc. or its affiliate
+            </div>
+        </div>
+
+    </footer>
+</body>
+
+</html>
